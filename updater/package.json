@@ -1,0 +1,6 @@
+{
+  "name": "university-publication-check",
+  "private": true,
+  "type": "module",
+  "dependencies": {"linkedom": "0.18.12"}
+}
